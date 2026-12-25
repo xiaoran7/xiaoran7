@@ -1,49 +1,49 @@
-<h1 align="center">Hi, I'm Tanner (Tangwg) 👋</h1>
+<h1 align="center">Hi, I'm Tanner (Tangwg)</h1>
 
 <p align="center">
-  <strong>Building open-source, self-hosted infrastructure for official AI coding agents.</strong><br />
-  <a href="https://agenthub.tannerlab.xyz/"><b>AgentHub Website</b></a> •
-  <a href="https://github.com/xiaoran7/agenthub"><b>AgentHub</b></a> •
-  <a href="https://github.com/xiaoran7/agenthub-plugins">ACP Plugins</a> •
-  <a href="https://github.com/xiaoran7/agent-nexus">Agent-Nexus</a> •
-  <a href="https://agenthub.tannerlab.xyz/llms.txt">llms.txt</a>
+  Building open-source AI agents, self-hosted tools and local-first applications.<br />
+  <a href="https://github.com/xiaoran7/Osmat"><b>Osmat</b></a> ·
+  <a href="https://github.com/xiaoran7/agenthub"><b>AgentHub</b></a> ·
+  <a href="https://agenthub.tannerlab.xyz/">AgentHub Website</a> ·
+  <a href="https://github.com/xiaoran7/agenthub-plugins">ACP Plugins</a>
 </p>
 
----
+## AI agents & remote development
 
-## Featured Flagship Project — [AgentHub](https://github.com/xiaoran7/agenthub)
+| Project | What it does |
+| --- | --- |
+| **[Osmat](https://github.com/xiaoran7/Osmat)** | Android, Windows and Web AI agent with its own configurable agent harness, phone-use tools, skills and memory. Can also connect to AgentHub coding sessions. |
+| **[AgentHub](https://github.com/xiaoran7/agenthub)** | Self-hosted remote continuation for coding agents including OpenAI Codex, Claude Code and Google Antigravity, with a Rust workstation runner, Web PWA and native Android client. |
+| [AgentHub Plugins](https://github.com/xiaoran7/agenthub-plugins) | ACP (Agent Client Protocol) adapters for Gemini CLI, Grok Build and ZCode. |
+| [Agent-Nexus](https://github.com/xiaoran7/agent-nexus) | Coordination and handoff for concurrent coding sessions across worktrees and machines. |
+| [Hermes Twin](https://github.com/xiaoran7/hermes-twin) | Hermes Agent integration with an Android client and an AgentHub ACP bridge. |
+| [AgentHub Website](https://github.com/xiaoran7/agenthub-website) | Bilingual project website with interactive demonstrations and documentation. |
+
+### AgentHub
 
 <p align="center">
   <a href="https://github.com/xiaoran7/agenthub">
-    <img src="https://agenthub.tannerlab.xyz/og-cover.png" alt="AgentHub — Self-Hosted Remote Control Plane for Official AI Coding Agents" width="100%" />
+    <img src="https://agenthub.tannerlab.xyz/og-cover.png" alt="AgentHub: self-hosted remote coding agent control plane" width="100%" />
   </a>
 </p>
 
-> **Self-hosted remote continuation &amp; multi-machine control plane for official AI coding agents** — continue **Claude Code**, **OpenAI Codex** (`--codex-shared`), **Google Antigravity (`agy`)**, **Claude Desktop**, **DeepSeek Harness**, and **SHA-256 verified ACP v1 plugins** (Gemini CLI, Grok Build, ZCode) from any desktop browser, mobile Web PWA, or native Android app.
+AgentHub runs on your workstation, connects over Tailnet, LAN or a self-hosted HTTPS relay, and lets you preview or continue supported coding sessions from another device.
 
-- **`~13.5 MB` Single-Binary Rust Runner**: Embedded `:4200` console, native Win32 tray, cold/hot SQLite `UsageIndexDb` ledger, and zero Electron bloat.
-- **Zero Inbound Workstation Ports**: Outbound-only TLS/WSS with automatic **Tailnet / LAN -> HTTPS Relay** failover and optional private `tailscale serve`.
-- **Zero-Intrusion Desktop Preview**: Opens live desktop runs read-only (`PREVIEW`) without stealing focus; explicit takeover guarded by `host_generation` fencing &amp; idempotent `client_cmd_id`.
-- **Privacy by Default**: MIT open source, zero telemetry, zero LLM API keys uploaded, `ws-*` path redaction, `fs_guard` remote folder sandbox, and lock-screen redacted alerts.
+[Website](https://agenthub.tannerlab.xyz/) · [Downloads](https://github.com/xiaoran7/agenthub/releases) · [Documentation](https://github.com/xiaoran7/agenthub#readme) · [Discussions](https://github.com/xiaoran7/agenthub/discussions)
 
-**Quick links**: [Official Website &amp; Interactive Demo](https://agenthub.tannerlab.xyz/) · [Releases (Runner + Android APK)](https://github.com/xiaoran7/agenthub/releases) · [Compare vs. Claude Code Remote &amp; SSH](https://agenthub.tannerlab.xyz/#compare) · [Discussions Q&amp;A](https://github.com/xiaoran7/agenthub/discussions)
+## Local-first applications & tools
 
----
+| Project | What it does |
+| --- | --- |
+| **[Solum（息壤）](https://github.com/xiaoran7/solum)** | Local-first personal assistant for schedules, reminders, memory and notification handling, with a Rust/SQLite core. |
+| **[Dovet](https://github.com/xiaoran7/dovet)** | Native Windows and Android file transfer and agent inbox using a self-hosted Relay. |
+| **[Jizhu Input（机杼输入）](https://github.com/xiaoran7/jizhu-input)** | Android and Windows input method with offline Pinyin, English candidates and speech input. |
+| [HUT-Schedule（湖南工业大学教务课表导出）](https://github.com/xiaoran7/HUT-Schedule) | Python CLI for exporting personal timetables, exams, grades and semester information to JSON. |
 
-## Open-Source Ecosystem
+## Experiments & teaching
 
-| Project | Focus | Stack &amp; License |
-| :--- | :--- | :--- |
-| **[AgentHub](https://github.com/xiaoran7/agenthub)** | Self-hosted remote Web PWA &amp; native Android control plane for Claude Code, Codex, Antigravity &amp; ACP v1 agents | Rust · TypeScript · Kotlin Compose · `MIT` |
-| **[AgentHub Plugins](https://github.com/xiaoran7/agenthub-plugins)** | Official SHA-256 verified ACP `protocolVersion: 1` adapter registry (`gemini_cli`, `grok_build`, `zcode`) | Node.js ESM · JSON-RPC 2.0 · `MIT` |
-| **[AgentHub Website](https://github.com/xiaoran7/agenthub-website)** | SSG-prerendered official showcase site with interactive approval demo, JSON-LD graph &amp; `llms*.txt` | React 19 · Vite · TypeScript · `MIT` |
-| **[Agent-Nexus](https://github.com/xiaoran7/agent-nexus)** | Zero-overhead concurrency coordinator &amp; resilient AI gateway preventing file-edit and Git worktree conflicts across Claude Code, Codex &amp; Cursor | TypeScript · MCP · `MIT` |
-| **[Hermes Twin](https://github.com/xiaoran7/hermes-twin)** | Cloud Hermes Agent + Android Mobile Twin with Shizuku VirtualDisplay, StrongBox biometric guard &amp; AgentHub ACP bridge | Kotlin · Python · Android · `MIT` |
-| **[Solum](https://github.com/xiaoran7/solum)** | Local-first personal schedule, reminders, memory &amp; notification-guard assistant | Rust · SQLite · Tauri 2 · Android · `MIT` |
+- [Spectro-Waveguide Lab（智能光谱分析仪与虚拟实验室）](https://github.com/xiaoran7/spectro-waveguide-lab) — team physics project exploring spectroscopy, optical diffraction and AR waveguide simulation.
 
----
+## Engineering focus
 
-## Engineering Focus
-
-- **Languages &amp; Runtimes**: Rust (2024), TypeScript / Node.js >= 22, Kotlin / Jetpack Compose, Python
-- **Core Interests**: Local-first AI coding infrastructure, official CLI agent protocols (Codex `app-server`, Claude Code, Antigravity, ACP v1, MCP), low-memory systems programming, Tailnet / zero-port networking, and privacy-preserving observability.
+Rust, TypeScript, Kotlin / Jetpack Compose, Python; agent runtimes and official CLI protocols (ACP, MCP, Codex app-server), self-hosted remote access and local-first software.
