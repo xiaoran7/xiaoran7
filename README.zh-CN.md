@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-  <a href="https://github.com/xiaoran7/Osmat"><img src="assets/osmat.svg" width="40" alt=""><br><strong>Osmat</strong></a>
+  <a href="https://github.com/xiaoran7/Osmat"><img src="assets/osmat.png" width="40" alt=""><br><strong>Osmat</strong></a>
   <p>在 Android、Windows 和网页上运行 AI 助手。你可以选择它能用的工具，授权它操作手机应用。</p>
 </td>
 <td width="50%" valign="top">

@@ -11,7 +11,7 @@ I’m **Tanner** (Tangwg), a student at Hunan University of Technology in Zhuzho
 <table>
 <tr>
 <td width="50%" valign="top">
-  <a href="https://github.com/xiaoran7/Osmat"><img src="assets/osmat.svg" width="40" alt=""><br><strong>Osmat</strong></a>
+  <a href="https://github.com/xiaoran7/Osmat"><img src="assets/osmat.png" width="40" alt=""><br><strong>Osmat</strong></a>
   <p>Run an AI agent on Android, Windows or the web. Give it access to the apps you choose on your phone.</p>
 </td>
 <td width="50%" valign="top">
