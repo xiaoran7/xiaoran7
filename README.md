@@ -1,49 +1,54 @@
-<h1 align="center">Hi, I'm Tanner (Tangwg)</h1>
+<a href="https://tannerlab.cn/?lang=en"><img src="assets/xiang-river.webp" width="100%" alt="Tanner’s desk overlooking the Xiang River in Zhuzhou at sunset"></a>
 
 <p align="center">
-  Building open-source AI agents, self-hosted tools and local-first applications.<br />
-  <a href="https://github.com/xiaoran7/Osmat"><b>Osmat</b></a> ·
-  <a href="https://github.com/xiaoran7/agenthub"><b>AgentHub</b></a> ·
-  <a href="https://agenthub.tannerlab.xyz/">AgentHub Website</a> ·
-  <a href="https://github.com/xiaoran7/agenthub-plugins">ACP Plugins</a>
+  <a href="https://tannerlab.cn/?lang=en"><b>Portfolio</b></a> &nbsp; · &nbsp;
+  <a href="https://blog.tannerlab.xyz/">Blog</a> &nbsp; · &nbsp;
+  <a href="README.zh-CN.md">简体中文</a>
 </p>
 
-## AI agents & remote development
+I’m **Tanner** (Tangwg), a student at Hunan University of Technology in Zhuzhou. I build tools that let me start a coding session at my desk and pick it up on my phone between classes.
 
-| Project | What it does |
-| --- | --- |
-| **[Osmat](https://github.com/xiaoran7/Osmat)** | Android, Windows and Web AI agent with its own configurable agent harness, phone-use tools, skills and memory. Can also connect to AgentHub coding sessions. |
-| **[AgentHub](https://github.com/xiaoran7/agenthub)** | Self-hosted remote continuation for coding agents including OpenAI Codex, Claude Code and Google Antigravity, with a Rust workstation runner, Web PWA and native Android client. |
-| [AgentHub Plugins](https://github.com/xiaoran7/agenthub-plugins) | ACP (Agent Client Protocol) adapters for Gemini CLI, Grok Build and ZCode. |
-| [Agent-Nexus](https://github.com/xiaoran7/agent-nexus) | Coordination and handoff for concurrent coding sessions across worktrees and machines. |
-| [Hermes Twin](https://github.com/xiaoran7/hermes-twin) | Hermes Agent integration with an Android client and an AgentHub ACP bridge. |
-| [AgentHub Website](https://github.com/xiaoran7/agenthub-website) | Bilingual project website with interactive demonstrations and documentation. |
+<table>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://github.com/xiaoran7/Osmat"><img src="assets/osmat.svg" width="40" alt=""><br><strong>Osmat</strong></a>
+  <p>Run an AI agent on Android, Windows or the web. Give it access to the apps you choose on your phone.</p>
+</td>
+<td width="50%" valign="top">
+  <a href="https://github.com/xiaoran7/agenthub"><img src="assets/agenthub.png" width="40" alt=""><br><strong>AgentHub</strong></a>
+  <p>Connect to Codex or Claude Code on your computer. Review changes and approve commands from your phone.</p>
+</td>
+</tr>
+<tr>
+  <td><a href="https://osmat.tannerlab.xyz/">Site</a> · <a href="https://github.com/xiaoran7/Osmat/releases/latest">Download</a></td>
+  <td><a href="https://agenthub.tannerlab.xyz/">Site</a> · <a href="https://github.com/xiaoran7/agenthub/releases/latest">Download</a></td>
+</tr>
+</table>
 
-### AgentHub
+I use **Rust** for AgentHub’s self-hosted runner, **Kotlin** for Android and **TypeScript** for the web.
 
-<p align="center">
-  <a href="https://github.com/xiaoran7/agenthub">
-    <img src="https://agenthub.tannerlab.xyz/og-cover.png" alt="AgentHub: self-hosted remote coding agent control plane" width="100%" />
-  </a>
-</p>
+<details>
+<summary><b>More tools for coding agents</b></summary>
 
-AgentHub runs on your workstation, connects over Tailnet, LAN or a self-hosted HTTPS relay, and lets you preview or continue supported coding sessions from another device.
+- [Agent-Nexus](https://github.com/xiaoran7/agent-nexus) coordinates parallel coding sessions across Git worktrees and machines.
+- [AgentHub Plugins](https://github.com/xiaoran7/agenthub-plugins) connects Gemini CLI, Grok Build and ZCode through ACP.
+- [Hermes Twin](https://github.com/xiaoran7/hermes-twin) connects a cloud-hosted Hermes Agent to Android and AgentHub.
+- [AgentHub Website](https://github.com/xiaoran7/agenthub-website) hosts the bilingual demos and [documentation](https://github.com/xiaoran7/agenthub#readme). Ask questions in [Discussions](https://github.com/xiaoran7/agenthub/discussions).
 
-[Website](https://agenthub.tannerlab.xyz/) · [Downloads](https://github.com/xiaoran7/agenthub/releases) · [Documentation](https://github.com/xiaoran7/agenthub#readme) · [Discussions](https://github.com/xiaoran7/agenthub/discussions)
+</details>
 
-## Local-first applications & tools
+## Everyday tools
 
-| Project | What it does |
-| --- | --- |
-| **[Solum（息壤）](https://github.com/xiaoran7/solum)** | Local-first personal assistant for schedules, reminders, memory and notification handling, with a Rust/SQLite core. |
-| **[Dovet](https://github.com/xiaoran7/dovet)** | Native Windows and Android file transfer and agent inbox using a self-hosted Relay. |
-| **[Jizhu Input（机杼输入）](https://github.com/xiaoran7/jizhu-input)** | Android and Windows input method with offline Pinyin, English candidates and speech input. |
-| [HUT-Schedule（湖南工业大学教务课表导出）](https://github.com/xiaoran7/HUT-Schedule) | Python CLI for exporting personal timetables, exams, grades and semester information to JSON. |
+- **[Dovet](https://github.com/xiaoran7/dovet)** · Send files between Windows and Android and resume interrupted transfers.
+- **[Jizhu Input](https://github.com/xiaoran7/jizhu-input)** · Type in Chinese or dictate in Mandarin offline with Rime and Vosk.
+- **[Solum](https://github.com/xiaoran7/solum)** · Turn a shared message into a reminder you can review and save locally.
 
-## Experiments & teaching
+## On campus
 
-- [Spectro-Waveguide Lab（智能光谱分析仪与虚拟实验室）](https://github.com/xiaoran7/spectro-waveguide-lab) — team physics project exploring spectroscopy, optical diffraction and AR waveguide simulation.
+- **[Spectro-Waveguide Lab](https://github.com/xiaoran7/spectro-waveguide-lab)** · Our physics team built four virtual labs. Change the slit spacing, watch the interference pattern shift and compare the results with theory.
+- **[HUT-Schedule](https://github.com/xiaoran7/HUT-Schedule)** · Use Python to export class schedules, exams and grades from the university portal as JSON.
 
-## Engineering focus
+## Engineering notes in Chinese
 
-Rust, TypeScript, Kotlin / Jetpack Compose, Python; agent runtimes and official CLI protocols (ACP, MCP, Codex app-server), self-hosted remote access and local-first software.
+- [Android 应用退到后台后，通知是怎么送达的？](https://blog.tannerlab.xyz/posts/android-push-wechat-fcm-dilemma/)
+- [从 Rust 到 Android，AgentHub 如何接续电脑上的编程会话](https://blog.tannerlab.xyz/posts/agenthub-open-source-remote-control-plane-vs-alma/)
