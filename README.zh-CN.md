@@ -11,11 +11,11 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-  <a href="https://github.com/xiaoran7/Osmat"><img src="assets/osmat.png" width="40" alt=""><br><strong>Osmat</strong></a>
+  <a href="https://github.com/xiaoran7/Osmat"><img src="https://raw.githubusercontent.com/xiaoran7/Osmat/main/apps/web/public/icons/osma-icon-128.png" width="40" alt=""><br><strong>Osmat</strong></a>
   <p>在 Android、Windows 和网页上运行 AI 助手。你可以选择它能用的工具，授权它操作手机应用。</p>
 </td>
 <td width="50%" valign="top">
-  <a href="https://github.com/xiaoran7/agenthub"><img src="assets/agenthub.png" width="40" alt=""><br><strong>AgentHub</strong></a>
+  <a href="https://github.com/xiaoran7/agenthub"><img src="https://raw.githubusercontent.com/xiaoran7/agenthub/main/apps/web/public/icon-96.png" width="40" alt=""><br><strong>AgentHub</strong></a>
   <p>在手机上接续电脑里的 Codex 或 Claude Code 会话。通过自建服务查看改动、批准命令、回复消息。</p>
 </td>
 </tr>
